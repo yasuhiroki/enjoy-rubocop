@@ -1,0 +1,3 @@
+[submodule "vendor/gems/rubocop-submodule"]
+	path = vendor/gems/rubocop-submodule
+	url = https://github.com/yasuhiroki/rubocop-submodule
