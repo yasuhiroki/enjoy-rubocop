@@ -2,7 +2,7 @@ PATH
   remote: vendor/gems/rubocop-submodule
   specs:
     rubocop-submodule (0.0.0)
-      rubocop (= 1.87.0)
+      rubocop (~> 1.87)
 
 GEM
   specs:
