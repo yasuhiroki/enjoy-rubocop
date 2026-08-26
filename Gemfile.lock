@@ -1,5 +1,6 @@
-PATH
-  remote: vendor/gems/rubocop-submodule
+GIT
+  remote: https://github.com/yasuhiroki/rubocop-submodule.git
+  revision: 7e77e09c1f9293db64bb731a3d05aa952457f062
   specs:
     rubocop-submodule (0.0.0)
       rubocop (~> 1.87)
