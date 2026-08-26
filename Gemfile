@@ -6,3 +6,5 @@ if File.exist?("#{submodule_path}/rubocop-submodule.gemspec")
 else
   gem "rubocop-submodule", git: "https://github.com/yasuhiroki/rubocop-submodule.git"
 end
+
+gem 'faraday', '~> 2'
